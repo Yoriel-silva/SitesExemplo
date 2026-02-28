@@ -1,0 +1,89 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial
+}
+
+body{
+    background:#f4f4f4;
+    color:#222
+}
+
+header{
+    background:#111;
+    color:#fff;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between
+}
+
+nav a{
+    color:#fff;
+    margin-left:20px;
+    text-decoration:none;
+    font-weight:bold
+}
+
+.banner{
+    background:url("https://images.pexels.com/photos/996329/pexels-photo-996329.jpeg") center/cover;
+    height:420px;
+    display:flex;
+    align-items:center;
+    padding:50px;
+    color:#fff
+}
+
+.banner h2{
+    font-size:42px
+}
+
+.btn{
+    background:#e91e63;
+    border:none;
+    color:#fff;
+    padding:12px 25px;
+    border-radius:6px;
+    margin-top:10px
+}
+
+.produtos{
+    padding:50px;
+    text-align:center
+}
+
+.grid{display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px
+}
+
+.card{
+    background:#fff;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1)
+}
+
+.card img{width:100%;
+    height:220px;
+    object-fit:cover
+}
+
+.card-body{
+    padding:20px
+}
+
+.price{
+    color:#e91e63;
+    font-weight:bold;
+    margin:10px 0
+}
+
+footer{
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:25px;
+    margin-top:40px
+}
